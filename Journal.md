@@ -2316,3 +2316,65 @@ I am starting to get a clearer idea of how the visual identity of the seasonal e
 One of the main things I want to pay attention to is the relationship between the background, the diggable tiles, and the ground underneath them. When a player digs through a tile, the revealed surface should feel like a natural continuation of the environment rather than a completely separate texture. This will be important for making the digging mechanic visually understandable.
 
 Next, I want to create more variations of the autumn tiles and continue refining the winter assets. I also want to test how the tiles look when arranged together in a grid, rather than judging each one individually. This should help me identify repetition, colour clashes, or details that become too distracting when repeated across a large area.
+first version 
+![alt text](image-22.png)
+![alt text](image-23.png)
+![alt text](image-24.png)
+second version
+![alt text](image-16.png)
+![alt text](image-17.png)
+![alt text](image-18.png)
+![alt text](image-19.png)
+![alt text](image-20.png)
+![alt text](image-21.png)
+
+
+# Week 11 Journal – Asset Creation and Visual Refinement
+
+This week, I focused on moving further into the visual production of the game. After exploring different themes and establishing a general visual direction, I started refining the details and drawing the actual assets that will be used in the game. I also worked on creating variations of the player characters.
+
+### Refining Visual Details
+
+I spent some time going back over the visual concepts and fixing details that needed improvement. I wanted to make sure that the different elements felt cohesive and that the overall style remained consistent.
+
+I paid particular attention to colours, shapes, textures, and small decorative details. Since the game will be displayed on a large shared screen with multiple players interacting at once, I also had to consider readability. The assets need to be visually interesting without becoming too complicated or distracting from the gameplay.
+
+I tried to keep the visual style relatively simple while still giving the environment enough personality. I think small details, such as variations in texture and decorative elements, can make a big difference in making the game world feel more complete.
+
+### Drawing the Game Assets
+
+Another important part of this week's work was drawing the assets themselves. I started translating the earlier mockups and ideas into individual visual elements that can eventually be imported into Unity.
+
+While drawing, I had to think about how the assets would function within the actual game rather than just how they look on their own. For example, the diggable tiles need to work together when placed in a grid, creating a continuous surface rather than looking like separate illustrations.
+
+I also considered how the different textures and colours would interact with the background and the surface underneath the tiles. Since digging is one of the main mechanics, the visual transition between an undug tile and the revealed ground needs to be clear to the player.
+
+### Character Variations
+
+I also worked on drawing different variations of the player characters. Since multiple people will be playing simultaneously, I wanted the characters to have enough visual differences to make it easier to distinguish between players.
+
+The variations help give the characters more personality while keeping them recognizable as belonging to the same game. I wanted to maintain a consistent design language across all of them, so that even with different appearances, they still feel like part of one character set.
+
+This is especially important for a large multiplayer game because players should be able to identify their own characters quickly, as well as recognize other players moving around the arena.
+
+### Thoughts and Next Steps
+
+I feel like this week was an important step in moving from the initial visual exploration into actually producing the artwork for the game. Having the assets drawn and the character variations developed makes the visual direction feel more concrete.
+
+I also realized that designing assets for a game requires thinking about how they will be used together, not just how each individual element looks. Repetition, readability, scale, and consistency all need to be considered, especially when the assets will fill a large playing area.
+
+Next, I want to continue refining the assets, organize them for implementation, and start seeing how they look within the actual game environment. I would also like to check whether the character variations are distinct enough when several players are on screen at the same time.
+
+new tiles 
+![alt text](image-25.png)
+![alt text](image-26.png)
+![alt text](image-27.png)
+
+assets door version :
+![alt text](image-28.png)
+
+![alt text](image-29.png)
+![alt text](image-30.png)
+![alt text](image-31.png)
+
+test : ![alt text](image-32.png)![alt text](image-33.png)
