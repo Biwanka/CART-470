@@ -2378,3 +2378,73 @@ assets door version :
 ![alt text](image-31.png)
 
 test : ![alt text](image-32.png)![alt text](image-33.png)
+
+# Week 12 Journal 
+
+This week, I focused on developing the visual assets and characters for our game. We now have two level environments, one winter-themed and one autumn-themed, and I continued working on the characters that will populate these levels. A big part of my work was exploring different character designs and approaches to animation, trying to find ways to keep the artwork simple and easy to produce while still looking polished and fitting the overall visual direction of the game.
+
+### Developing the Two Levels
+
+We now have two different levels: a winter level and a fall level. Having both environments gives the game more visual variety while allowing us to explore two different seasonal atmospheres.
+
+I wanted the characters and assets to feel appropriate within these environments, but also to maintain a consistent visual identity across the game. This meant thinking about how the character designs, colours, and shapes would work with the backgrounds and the overall pixel-inspired aesthetic.
+
+### Mushroom Characters and Animation
+
+My first character approach was to create mushroom characters. I designed four different mushroom variations, experimenting with their shapes, colours, and small details to give each one its own personality.
+
+After creating the initial designs, we added walking animations for both the front and back views. This allowed the characters to feel more alive and responsive during gameplay. It also meant thinking about how to animate them without making the designs too complicated or losing the simplicity of their original appearance.
+
+This was one of the approaches I wanted to explore because mushrooms fit naturally into the woodland and seasonal environments, especially the autumn level.
+
+### Beetroot and Vegetation Characters
+
+I also created three new beetroot-inspired vegetation characters. These followed a similar approach to the mushroom characters, using simple shapes and recognizable plant features to create characters that feel playful and distinct.
+
+Like the mushrooms, these characters now have front-facing and back-facing walking animations. I wanted to see how different types of organic shapes could work as characters while still following a consistent style.
+
+Working on both the mushrooms and the vegetation characters gave me an opportunity to explore how much personality could be created through colour, shape, and small visual details rather than relying on complicated character designs.
+
+### Square Animal Characters
+
+Another approach I explored was designing a collection of square-shaped animal characters. This was a slightly different direction from the mushrooms and beetroot characters.
+
+I designed a set of animals, including a bear, rabbit, possum, deer, owl, fox, raccoon, beaver, platypus, and skunk. Instead of giving them arms, legs, or more traditional animal proportions, I kept their bodies square and used their faces, ears, markings, and other recognizable features to communicate which animal they represent.
+
+The main reason for this approach was to simplify the character production process. Since these characters do not have limbs, they do not require the same walking animations as the mushroom and vegetation characters. They can remain visually appealing and recognizable without needing additional animation work.
+
+I also think this style connects particularly well with the square pixel-inspired aesthetic of the game and the mosaic mechanic. The block-like shapes make the characters feel as though they belong in the same visual world as the coloured blocks players collect. This creates a stronger connection between the characters and the central gameplay concept.
+
+### Thoughts on the Different Approaches
+
+Exploring these three character approaches helped me think more carefully about the balance between visual design and technical requirements.
+
+The mushroom and beetroot characters have more organic shapes and require front and back walking animations, which gives them more movement and personality. On the other hand, the square animal characters are much simpler to produce and do not require limb animations.
+
+I think both directions have their strengths. The animated characters bring more life to the environment, while the square animals offer a simpler solution that still fits the game's visual identity. It was important for me to explore alternatives rather than commit to one complicated character style from the beginning.
+
+I also wanted to make sure that simplicity did not mean sacrificing the quality or personality of the designs. Even with limited shapes and details, I think there are many ways to make each character feel unique and recognizable.
+
+
+![alt text](image-34.png)
+![alt text](image-35.png)
+![alt text](image-36.png)
+![alt text](image-37.png)
+![alt text](image-38.png)
+![alt text](image-39.png)
+![alt text](image-40.png)
+![alt text](image-41.png)
+![alt text](image-42.png)
+![alt text](image-43.png)
+![alt text](image-44.png)
+![alt text](image-45.png)
+![alt text](image-50.png)
+![alt text](image-46.png)
+![alt text](image-47.png)
+
+extra assets drawn: 
+
+![alt text](image-48.png)
+![alt text](image-49.png)
+![alt text](image-51.png)
+![alt text](image-52.png)
